@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anjana Aberathna | Portfolio</title>
+<meta name="description" content="Portfolio of Anjana Aberathna – AI, Machine Learning and Software Development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="nav">
+  <nav class="nav-links" id="menu" aria-label="Main">
+    <a href="#about">About Me</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
+  </nav>
+  <a href="#home" class="logo" aria-label="Home" text-color="orange">A</a>
+  <div class="nav-right">
+    <button id="theme" class="icon-btn" aria-label="Toggle dark / light mode">◐</button>
+    <a href="#contact" class="pill pill-light">Contact Me</a>
+    <button id="burger" class="icon-btn burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap" id="home">
+  <div class="hero-text">
+    <h1>My name<br>is <b>Anjana Aberathna </b></h1>
+    <p>I am a AI Engineer & Software Developer working with AI, machine learning and software development.</p>
+    <div class="row">
+      <a href="#contact" class="pill pill-orange">Hire Me</a>
+      <a href="assets/cv/Anjana_Aberathna_CV.pdf" download class="pill pill-line">Download CV</a>
+    </div>
+    <div class="chips">
+      <span class="chip c1">python</span><span class="chip c1">tensorflow</span>
+      <span class="chip c2">javascript</span><span class="chip c3">flutter</span>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="slash"></div>
+    <img class="photo" src="assets/images/profile_photo.jpeg" alt="Anjana Aberathna – profile photo">
+    <div class="badge"><strong>X+</strong><span>years experience</span></div>
+  </div>
+</section>
+
+<section class="wrap" id="about">
+  <h2>About Me</h2>
+  <div class="about-grid">
+    <p>Dedicated and passionate Computer Science undergraduate with a strong foundation in software development, 
+      problem-solving, and modern technologies. Eager to leverage technical skills, 
+      academic knowledge, and a continuous learning mindset to contribute effectively to innovative tech projects and dynamic software engineering teams. 
+      Always enthusiastic about building efficient solutions and exploring emerging trends in the IT industry.</p>
+    <ul class="facts">
+      <li><span>Location</span>Gelioya, Sri Lanka</li>
+      <li><span>Email</span>anjanaaberathna01@gmail.com</li>
+      <li><span>Focus</span>AI / ML / Full-stack</li>
+      <li><span>Status</span>Open to work</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap" id="skills">
+  <h2>Technical Skills</h2>
+  <div class="skill-grid" id="skillGrid"></div>
+</section>
+
+<section class="wrap" id="projects">
+  <h2>Latest Projects</h2>
+  <div id="projGroups"></div>
+</section>
+
+<section class="wrap" id="education">
+  <h2>Education</h2>
+  <ol class="timeline">
+    <li><time>20XX – Present</time><h3>[Degree / Programme Name]</h3><p>[University / Institute] · [Short note: GPA, thesis, focus]</p></li>
+    <li><time>20XX – 20XX</time><h3>[Diploma / Certificate]</h3><p>[Institute] · [Short note]</p></li>
+    <li><time>20XX</time><h3>[Course / Certification]</h3><p>[Provider] · [Short note]</p></li>
+  </ol>
+</section>
+
+<section class="wrap" id="contact">
+  <div class="contact">
+    <div>
+      <h2>Let’s work together</h2>
+      <p>[One sentence on what you can help with.]</p>
+      <div class="socials">
+        <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://twitter.com/your-username" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://instagram.com/your-username" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:your.email@example.com">Email</a>
+      </div>
+      <a href="assets/cv/Anjana_Aberathna_CV.pdf" download class="pill pill-orange">Download CV</a>
+    </div>
+    <form id="form">
+      <input name="name" placeholder="Your name" required>
+      <input name="email" type="email" placeholder="Your email" required>
+      <textarea name="msg" rows="4" placeholder="Message" required></textarea>
+      <button class="pill pill-orange" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot">© <span id="yr"></span> Your Name. All rights reserved.</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
