@@ -6,10 +6,10 @@ const SKILLS = {
   "Tools": ["Git & GitHub","Docker","Linux","Figma","Vercel"]
 };
 const PROJECTS = [
-  {c:"ai",  t:"AI Project Title 1", d:"[Short description of the model, dataset and result.]", tags:["Python","TensorFlow"], img:"assets/images/ai-project-1.jpg", live:"#", code:"https://github.com/your-username/ai-project-1"},
+  {c:"ai",  t:"Paddy Disease & Nutrient Diagnostic System", d:"Developed a cross-platform mobile app leveraging a hierarchical cascading CNN ensemble (MobileNetV2, EfficientNet, DenseNet, Inception) to detect paddy leaf diseases and nutrient deficiencies / Built a Python Flask REST backend for real-time image processing, data normalization, and contextual validation using regional soil and weather data.", tags:["Python","TensorFlow"], img:"assets/images/ai-project-1.jpg", live:"#", code:"https://github.com/your-username/ai-project-1"},
   {c:"ai",  t:"AI Project Title 2", d:"[Short description.]", tags:["PyTorch","OpenCV"], live:"#", code:"https://github.com/your-username/ai-project-2"},
   {c:"ai",  t:"AI Project Title 3", d:"[Short description.]", tags:["scikit-learn","Pandas"], live:"#", code:"https://github.com/your-username/ai-project-3"},
-  {c:"soft",t:"Software Project Title 1", d:"[Short description of what it does.]", tags:["Flutter","Firebase"], live:"#", code:"https://github.com/your-username/software-project-1"},
+  {c:"soft",t:"Software Project Title 1", d:"[Short description of what it does.]", tags:["Flutter","Firebase"], live:"#",img:"assets/images/software-project-1.jpg", code:"https://github.com/your-username/software-project-1"},
   {c:"soft",t:"Software Project Title 2", d:"[Short description.]", tags:["React","Node.js"], live:"#", code:"https://github.com/your-username/software-project-2"},
   {c:"soft",t:"Software Project Title 3", d:"[Short description.]", tags:["Java","MySQL"], live:"#", code:"https://github.com/your-username/software-project-3"},
   {c:"git", t:"GitHub Repo Name 1", d:"[Open-source or practice repository.]", tags:["Python"], live:"", code:"https://github.com/your-username/repo-1"},
@@ -57,7 +57,9 @@ $('#projGroups').innerHTML = GROUPS.map(g => `
     </div>
     <div class="track" tabindex="0" aria-label="${g.title}">
       ${PROJECTS.filter(p => p.c === g.c).map((p, i) => `
-        <article class="proj" style="--i:${Math.min(i, 5)}" tabindex="0" aria-expanded="false">          <div class="thumb">${p.img ? `<img src="${p.img}" alt="${p.t}" loading="lazy" draggable="false" onerror="this.onerror=null;this.src='${FALLBACK}'">` : p.t.charAt(0)}<span class="num">${String(i + 1).padStart(2, '0')}</span></div>
+        <article class="proj" style="--i:${Math.min(i, 5)}" tabindex="0" aria-expanded="false">          
+        <div class="thumb">${p.img ? `<img src="${p.img}" alt="${p.t}" loading="lazy" draggable="false" onerror="this.onerror=null;this.src='${FALLBACK}'">` : p.t.charAt(0)}
+        <span class="num">${String(i + 1).padStart(2, '0')}</span></div>
           <h3>${p.t}</h3><p>${p.d}</p>
           <div class="tags">${p.tags.map(t => `<span>${t}</span>`).join('')}</div>
           <div class="links">${p.live ? `<a href="${p.live}" target="_blank" rel="noopener">Live demo</a>` : ''}<a href="${p.code}" target="_blank" rel="noopener">Source code</a></div>
