@@ -7,7 +7,7 @@ const SKILLS = {
 };
 const PROJECTS = [
   {c:"ai",  t:"Paddy Disease & Nutrient Diagnostic System", d:"Developed a cross-platform mobile app leveraging a hierarchical cascading CNN ensemble (MobileNetV2, EfficientNet, DenseNet, Inception) to detect paddy leaf diseases and nutrient deficiencies / Built a Python Flask REST backend for real-time image processing, data normalization, and contextual validation using regional soil and weather data.", tags:["Python","TensorFlow"], img:"assets/images/ai-project-1.jpg", live:"#", code:"https://github.com/your-username/ai-project-1"},
-  {c:"ai",  t:"AI Project Title 2", d:"[Short description.]", tags:["PyTorch","OpenCV"], live:"#", code:"https://github.com/your-username/ai-project-2"},
+  {c:"ai",  t:"AI Project Title 2", d:"[Short description.]", tags:["PyTorch","OpenCV"], live:"#", img:"assets/images/ai-project-2.jpg" ,code:"https://github.com/your-username/ai-project-2"},
   {c:"ai",  t:"AI Project Title 3", d:"[Short description.]", tags:["scikit-learn","Pandas"], live:"#", code:"https://github.com/your-username/ai-project-3"},
   {c:"soft",t:"Software Project Title 1", d:"[Short description of what it does.]", tags:["Flutter","Firebase"], live:"#",img:"assets/images/software-project-1.jpg", code:"https://github.com/your-username/software-project-1"},
   {c:"soft",t:"Software Project Title 2", d:"[Short description.]", tags:["React","Node.js"], live:"#", code:"https://github.com/your-username/software-project-2"},
